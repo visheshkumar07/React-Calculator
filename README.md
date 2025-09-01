@@ -1,12 +1,42 @@
-# React + Vite
+<h1> ReactJS Calculator </h1>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple fully functional calculator built with ReactJS for practice. This project demonstrates the use of React functional components, hooks, and state management to handle user input and perform basic arithmetic operations.
 
-Currently, two official plugins are available:
+Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Perform basic arithmetic operations: ➕ Addition, ➖ Subtraction, ✖ Multiplication, ➗ Division
 
-## Expanding the ESLint configuration
+Decimal number support
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Clear (C) button to reset input
+
+Real-time input and output display
+
+Built with Vanilla CSS for styling
+
+Tech Stack
+
+ReactJS (functional components + hooks)
+
+JavaScript (ES6+)
+
+HTML5 & CSS3 (Vanilla CSS)
+
+Learning Outcomes
+
+Practiced state management in React
+
+Implemented event handling for buttons
+
+Improved understanding of component-based architecture
+
+Gained experience in building a real-world UI project with React
+</br>
+
+
+
+<img width="1919" height="1011" alt="Screenshot 2025-09-01 191719" src="https://github.com/user-attachments/assets/2161092b-ee05-48d0-bd58-a4e01068c82d" />
+
+
+
+<img width="1919" height="1022" alt="Screenshot 2025-09-01 191746" src="https://github.com/user-attachments/assets/ad335e30-67e1-48f3-95c9-c470927ad9ef" />
